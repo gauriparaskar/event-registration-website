@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fdf6f0;
+    color: #333;
+}
+
+/* NAVBAR */
+header { 
+    background: #5a2a27;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+nav a {
+    margin: 30px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("https://images.unsplash.com/photo-1455885661740-29cbf08a42fa");
+    background-size: cover;
+    color: white;
+}
+
+.btn {
+    background: #ff914d;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: white;
+    border-radius: 6px;
+}
+
+.section {
+    padding: 50px;
+    text-align: center;
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+/* EVENTS */
+.events-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.event-card {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #bbb;
+}
+
+/* TABLE */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 60%;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 12px;
+}
+
+th {
+    background: #5a2a27;
+    color: white;
+}
+
+/* FORM */
+.register form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+    gap: 10px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+button {
+    background: #5a2a27;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #7b3b35;
+}
+
+/* FOOTER */
+footer {
+    background: #5a2a27;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
